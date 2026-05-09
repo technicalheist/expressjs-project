@@ -1,0 +1,7 @@
+node_modules/*
+.env
+*.pem
+*.key
+token.txt
+credentials.json
+*.db
